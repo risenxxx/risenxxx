@@ -90,10 +90,16 @@ Bare metal and cloud in one cluster. Secrets come from Infisical through Externa
 
 [Infrastructure](https://github.com/gift-fight/gift-fight-infra) • [Codebase](https://github.com/gift-fight/gift-fight)
 
-### Tuned: a single home for your career history and resumes
+### Tolkly: a support chat for websites where an AI answers first and never makes an answer up
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-316192?style=flat-square&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-The model proposes and the code decides. Grounding checks reject any claim the source resume can't back, page fitting runs against the real PDF renderer, and an eval harness on real resumes picks prompts and models by measured quality and cost. Taking payments a few weeks after the first commit.
+Built alone, from the widget to the cluster.
 
-Runs on Talos on Hetzner via Pulumi, Flux GitOps, and content-hash image builds, so an unchanged service is never redeployed. VictoriaMetrics alerts. CI runs 400+ integration tests against real PostgreSQL and Redis before any image is built. An operator MCP server queries production in plain language through column-level database grants; writes go through a port with human confirmation and an audit journal.
+- **Answers carry their proof:** every claim links to the page it came from and quotes the line behind it, and the quote is checked by code, not by the model. On twenty questions about GrowthBook's docs it got all 15 they cover right and declined all 5 they don't.
+- **Knows when to hand off:** what the site's rules don't cover goes to a person, in the inbox or the team's Telegram, with the order number already attached. The handoff classifier makes the right call in 92 of 94 cases across 4 businesses and 5 languages.
+- **Fits any site:** the widget reads the site's colours, font and corners by itself, without a headless browser. The launcher is 8.8 KB of Web Components, and the chat loads only when opened.
+- **A flood, handled in a day:** an L7 flood hit the app at ~4M requests a minute. Within a day the pages moved to Cloudflare's edge, the node started accepting traffic only from Cloudflare, rate limits went in per request class, and a watcher in the cluster now puts flooding networks under a challenge on its own. Normal origin load fell from 4.4 to 0.4 requests a second.
 
-[tunedhq.io](https://tunedhq.io) • *Private repository — happy to walk through it on a call.*
+Talos on Hetzner via Pulumi, Flux GitOps, CloudNativePG, one Postgres instead of Postgres plus Redis, a queue and a vector database.
+
+[tolkly.io](https://tolkly.io) • *Private repository — happy to walk through it on a call.*
