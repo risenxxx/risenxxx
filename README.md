@@ -18,11 +18,13 @@
   </p>
 </div>
 
-| | |
-| :--- | :--- |
-| **3,000+** | people use [Frame Player](https://frameplayer.app) |
-| **7.4M** | downloads a month for [nestjs-zod](https://www.npmjs.com/package/nestjs-zod), which I created |
-| **92 of 94** | chats correctly passed or not passed to a person by [Tolkly](https://tolkly.io) in evals |
+<table align="center">
+  <tr>
+    <td align="center" width="280"><h3>3,000+</h3>people use<br/><a href="https://frameplayer.app">Frame Player</a><br/><br/></td>
+    <td align="center" width="280"><h3>7.4M</h3>downloads a month for<br/><a href="https://www.npmjs.com/package/nestjs-zod">nestjs-zod</a>, which I created<br/><br/></td>
+    <td align="center" width="280"><h3>92 of 94</h3>right calls on when to hand a chat<br/>to a person, in <a href="https://tolkly.io">Tolkly</a> evals<br/><br/></td>
+  </tr>
+</table>
 
 ---
 
@@ -85,7 +87,7 @@ Built with a business partner, launched to ~1,500 players, closed on funnel data
 - **Broken states shouldn't compile.** Typed contracts from the database to the UI, validation at every boundary.
 - **Agents type, I specify.** Requirements, constraints and tests come first. Nothing ships until edge cases, security and performance pass.
 
-| | |
+| Area | Tools |
 | :--- | :--- |
 | **Frontend** | TypeScript, React, Next.js, Svelte, Tailwind |
 | **Backend** | Node.js, NestJS, Hono, Bun, Temporal, .NET |
